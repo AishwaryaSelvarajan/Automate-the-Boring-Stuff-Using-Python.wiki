@@ -31,6 +31,29 @@ the *, /, //, and % operators are evaluated next, from left to right; and the + 
 
 ## String Concatenation and Replication
 
+* The meaning of an operator may change based on the data types of the values next to it. For example, + is the addition operator when it operates on two integers or floating-point values. However, when + is used on two string values, it joins the strings as the string concatenation operator. The expression evaluates down to a single, new string value that combines the text of the two strings.
+
+![image](https://user-images.githubusercontent.com/64583838/183691300-449f5823-2d87-4ce0-85d0-583be79e4a62.png)
+
+* However, if you try to use the + operator on a string and an integer value, Python will not know how to handle this, and it will display an error message.
+
+![image](https://user-images.githubusercontent.com/64583838/183692017-3d88aefd-c4c3-49ab-8e99-adb0fce4319f.png)
+
+* The error message Can't convert 'int' object to str implicitly means that Python thought you were trying to concatenate an integer to the string
+'Alice'. Your code will have to explicitly convert the integer to a string, because Python cannot do this automatically.
+
+* The * operator is used for multiplication when it operates on two integer or floating-point values. But when the * operator is used on one string
+value and one integer value, it becomes the string replication operator.
+
+![image](https://user-images.githubusercontent.com/64583838/183693213-43406e56-d6e4-4192-9326-0025dbdba5d6.png)
+
+* The * operator can be used with only two numeric values (for multiplication) or one string value and one integer value (for string replication).
+Otherwise, Python will just display an error message.
+
+![image](https://user-images.githubusercontent.com/64583838/183693748-233e1cc2-c504-4479-8732-2f89c29c0f05.png)
+
+
+
 
 
 

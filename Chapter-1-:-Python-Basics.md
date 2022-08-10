@@ -52,6 +52,34 @@ Otherwise, Python will just display an error message.
 
 ![image](https://user-images.githubusercontent.com/64583838/183693748-233e1cc2-c504-4479-8732-2f89c29c0f05.png)
 
+![image](https://user-images.githubusercontent.com/64583838/183999098-d7e79473-c376-405e-a877-545731755417.png)
+
+## Storing Values in Variables
+
+* A variable is like a box in the computer’s memory where you can store a single value. If you want to use the result of an evaluated expression later in your program, you can save it inside a variable.
+
+### Assignment Statements
+
+* An assignment statement consists of a variable name, an equal sign (called the assignment operator), and the value to be stored.
+
+![image](https://user-images.githubusercontent.com/64583838/184000923-0e9e8085-1ff8-4660-baa4-71755407ab8c.png)
+
+* When a new value is assigned to a variable the old value is forgotten and this is called overwriting.
+
+![image](https://user-images.githubusercontent.com/64583838/184001925-9b2834e3-91e6-4e38-85e0-9642f3054e6a.png)
+
+![image](https://user-images.githubusercontent.com/64583838/184002011-09dd211b-72db-4de0-ab28-6f98e2ea6ec3.png)
+
+### Variable Names
+
+* You can name a variable anything as long as it obeys the following three rules:
+   1. It can be only one word.
+   2. It can use only letters, numbers, and the underscore (_) character.
+   3. It can’t begin with a number.
+
+![image](https://user-images.githubusercontent.com/64583838/184002471-54b7bba9-6cc8-44ed-bf2f-af39ef71f4ae.png)
+
+* Variable names are case-sensitive, meaning that spam, SPAM, Spam, and sPaM are four different variables. It is a Python convention to start your variables with a lowercase letter.
 
 
 

@@ -81,6 +81,10 @@ Otherwise, Python will just display an error message.
 
 * Variable names are case-sensitive, meaning that spam, SPAM, Spam, and sPaM are four different variables. It is a Python convention to start your variables with a lowercase letter.
 
+## Your First Program
+
+* Interactive shell is good for running Python instructions one at a time, but to write a entire program you need a File Editor or IDE like Visual Studio.
+ 
 
 
 

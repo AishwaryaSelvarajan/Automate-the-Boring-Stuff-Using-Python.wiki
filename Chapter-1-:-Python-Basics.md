@@ -84,7 +84,64 @@ Otherwise, Python will just display an error message.
 ## Your First Program
 
 * Interactive shell is good for running Python instructions one at a time, but to write a entire program you need a File Editor or IDE like Visual Studio.
- 
+
+## Dissecting your program
+
+### Comments
+
+* The following line is called a comment.Python ignores comments, and you can use them to write notes or remind yourself what the code is trying to do. Any text for the rest of the line following a hash mark (#) is part of a comment.
+
+![image](https://user-images.githubusercontent.com/64583838/184498669-16724f6c-0a34-438e-b54b-5791669e0547.png)
+
+## The print() Function
+
+* The print() function displays the string value inside the parentheses on the screen. The line print('Hello world!') means “Print out the text in the string 'Hello world!'.” When Python executes this line, you say that Python is calling the print() function and the string value is being passed to the function. A value that is passed to a function call is an argument. Notice that the quotes are not printed to the screen. They just mark where the string begins and ends; they are not part of the string value.
+
+![image](https://user-images.githubusercontent.com/64583838/184498800-6c34c8b6-fee3-448b-91ac-28f372fd4e3d.png)
+
+## The input() Function
+
+* The input() function waits for the user to type some text on the keyboard and press enter. This function call evaluates to a string equal to the user’s text, and the previous line of code assigns the myName variable to this string value.
+
+![image](https://user-images.githubusercontent.com/64583838/184498874-2b901f4e-1bfc-4906-9293-6fd933e47fed.png)
+
+## Printing the User’s Name
+
+* The following call to print() actually contains the expression 'It is good to meet you, ' + myName between the parentheses. Remember that expressions can always evaluate to a single value. If 'Al' is the value stored in myName on the previous line, then this expression evaluates
+to 'It is good to meet you, Al'. This single string value is then passed to print(), which prints it on the screen.
+
+![image](https://user-images.githubusercontent.com/64583838/184498926-fec03e03-2d6a-4578-8314-6333a54b09bc.png)
+
+## The len() Function
+
+* You can pass the len() function a string value (or a variable containing a string), and the function evaluates to the integer value of the number of characters in that string.
+
+![image](https://user-images.githubusercontent.com/64583838/184498983-884279ad-fbc9-4cc6-bc73-d07a3d0ada0a.png)
+
+## The str(), int(), and float() Functions
+
+* If you want to concatenate an integer such as 29 with a string to pass to print(), you’ll need to get the value '29', which is the string form of 29. The str() function can be passed an integer value and will evaluate to a string value version of it, as follows:
+
+![image](https://user-images.githubusercontent.com/64583838/184499084-964ad988-785d-43fa-81e1-a2377b8e7762.png)
+
+* Because str(29) evaluates to '29', the expression 'I am ' + str(29) + ' years old.' evaluates to 'I am ' + '29' + ' years old.', which in turn
+evaluates to 'I am 29 years old.'. This is the value that is passed to the print() function.
+* The str() function is handy when you have an integer or float that you want to concatenate to a string. The int() function is also helpful if you
+have a number as a string value that you want to use in some mathematics. For example, the input() function always returns a string, even if the user enters a number. Enter spam = input() into the interactive shell and enter 101 when it waits for your text.
+
+![image](https://user-images.githubusercontent.com/64583838/184499163-a973b7a2-e8b4-49a5-9af6-7bc1db221ecb.png)
+
+* The value stored inside spam isn’t the integer 101 but the string '101'. If you want to do math using the value in spam, use the int() function to get the integer form of spam and then store this as the new value in spam.
+
+![image](https://user-images.githubusercontent.com/64583838/184499211-f1ce42ae-2cde-4091-9ca2-cd7ff808a0ca.png)
+
+* Now you should be able to treat the spam variable as an integer instead of a string.
+
+
+
+
+
+
 
 
 
